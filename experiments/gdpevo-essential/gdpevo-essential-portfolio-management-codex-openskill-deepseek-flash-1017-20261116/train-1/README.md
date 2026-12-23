@@ -5,11 +5,19 @@
 - Selected source recorded in all 15 test configurations: `openskill-portfolio-management-retry-train/2026-11-16__02-43-24/train_tasks__z6fsrfQ/artifacts/submission/skill`.
 - The 15 test configurations contain identical injected `SKILL.md` text.
 - [Example test configuration](https://github.com/Peiyuan-Wang/gdpevo-codex-toolkit-traces/blob/7c4486e3ea483c4b5d60d32725120eb2eb486804/experiments/gdpevo-essential/gdpevo-essential-portfolio-management-codex-openskill-deepseek-flash-1017-20261116/traces/test/attempt-1/portfolio-management-test-001/result.json).
-- The frozen `final-skill/SKILL.md` is the exact text embedded in those configurations.
+- The frozen `final-skill/SKILL.md` reproduces the text embedded in those configurations.
 - Source archive: [openskill-portfolio-management-retry-train.tar.gz](https://github.com/Peiyuan-Wang/gdpevo-codex-toolkit-traces/blob/7c4486e3ea483c4b5d60d32725120eb2eb486804/reproducibility/training-archives/openskill-portfolio-management-retry-train.tar.gz).
 - Skill in archive: `openskill-portfolio-management-retry-train/2026-11-16__02-43-24/train_tasks__z6fsrfQ/artifacts/submission/skill/`.
 - Harbor trial result in archive: `openskill-portfolio-management-retry-train/2026-11-16__02-43-24/train_tasks__z6fsrfQ/result.json`.
 - The archived skill matches the text embedded in every test configuration.
+- The local final-skill copy removes excess trailing blank lines from these files; the archive and test configuration retain the exact original content:
+  - `SKILL.md`
+  - `scripts/README.md`
+  - `scripts/__init__.py`
+  - `skills/allocation-committee-views/SKILL.md`
+  - `skills/asteria-data-contract/SKILL.md`
+  - `skills/credit-portfolio-rebalance/SKILL.md`
+  - `skills/equity-correlation-review/SKILL.md`
 
 ## Score and usage
 

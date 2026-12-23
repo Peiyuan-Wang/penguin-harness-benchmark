@@ -159,4 +159,3 @@ minimum exact pair. Keep those roles in that item order.
 - Choosing the other member of a low pair as the diversifier when its overall
   correlation profile is high.
 - Calling a positive high correlation a diversification benefit.
-

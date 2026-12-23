@@ -206,4 +206,3 @@ Keep the correlation summary and allocation rows in the template's exact item or
   holdings and index membership.
 - Claiming a committee rotation is approved when a material unresolved breach lacks
   remedial action.
-

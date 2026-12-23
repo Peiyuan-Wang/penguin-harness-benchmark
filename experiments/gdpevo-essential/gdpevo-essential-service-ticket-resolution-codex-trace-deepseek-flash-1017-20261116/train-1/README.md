@@ -5,7 +5,7 @@
 - Selected source recorded in all 15 test configurations: `trace-service-train/2026-11-15__15-58-09/train_tasks__BzDxMXU/artifacts/submission/skill`.
 - The 15 test configurations contain identical injected `SKILL.md` text.
 - [Example test configuration](https://github.com/Peiyuan-Wang/gdpevo-codex-toolkit-traces/blob/7c4486e3ea483c4b5d60d32725120eb2eb486804/experiments/gdpevo-essential/gdpevo-essential-service-ticket-resolution-codex-trace-deepseek-flash-1017-20261116/traces/test/attempt-1/service-ticket-resolution-test-001/result.json).
-- The frozen `final-skill/SKILL.md` is the exact text embedded in those configurations.
+- The frozen `final-skill/SKILL.md` reproduces the text embedded in those configurations.
 - Source archive: [trace-service-train.tar.gz](https://github.com/Peiyuan-Wang/gdpevo-codex-toolkit-traces/blob/7c4486e3ea483c4b5d60d32725120eb2eb486804/reproducibility/training-archives/trace-service-train.tar.gz).
 - Skill in archive: `trace-service-train/2026-11-15__15-58-09/train_tasks__BzDxMXU/artifacts/submission/skill/`.
 - Harbor trial result in archive: `trace-service-train/2026-11-15__15-58-09/train_tasks__BzDxMXU/result.json`.

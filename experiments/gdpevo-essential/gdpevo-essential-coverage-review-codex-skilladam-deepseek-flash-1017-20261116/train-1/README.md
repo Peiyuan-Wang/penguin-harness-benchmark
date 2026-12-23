@@ -5,7 +5,7 @@
 - Selected source recorded in all 15 test configurations: `skilladam-coverage-review-train/2026-11-15__21-12-47/train_tasks__sNoM7DW/artifacts/submission/skill`.
 - The 15 test configurations contain identical injected `SKILL.md` text.
 - [Example test configuration](https://github.com/Peiyuan-Wang/gdpevo-codex-toolkit-traces/blob/7c4486e3ea483c4b5d60d32725120eb2eb486804/experiments/gdpevo-essential/gdpevo-essential-coverage-review-codex-skilladam-deepseek-flash-1017-20261116/traces/test/attempt-1/coverage-review-test-001/result.json).
-- The frozen `final-skill/SKILL.md` is the exact text embedded in those configurations.
+- The frozen `final-skill/SKILL.md` reproduces the text embedded in those configurations.
 - Source archive: [skilladam-coverage-review-train.tar.gz](https://github.com/Peiyuan-Wang/gdpevo-codex-toolkit-traces/blob/7c4486e3ea483c4b5d60d32725120eb2eb486804/reproducibility/training-archives/skilladam-coverage-review-train.tar.gz).
 - Skill in archive: `skilladam-coverage-review-train/2026-11-15__21-12-47/train_tasks__sNoM7DW/artifacts/submission/skill/`.
 - Harbor trial result in archive: `skilladam-coverage-review-train/2026-11-15__21-12-47/train_tasks__sNoM7DW/result.json`.

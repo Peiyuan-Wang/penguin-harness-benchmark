@@ -48,7 +48,7 @@ The adapter delegates the toolkit workflow to Codex and Harbor. OpenSkill uses s
 
 ## Training records and selected skills
 
-Each trained experiment has one `train-1/` attempt. The training score, when available, is the Harbor verifier's score for the exported training answers; it is not a held-out test score and can differ from a checkpoint selection mean. The final skill is the exact `SKILL.md` injected into all 15 test runs. Where an archive is available, its exported `SKILL.md` was also compared directly with that text; matching checkpoint paths and the original selected source are recorded in the phase README.
+Each trained experiment has one `train-1/` attempt. The training score, when available, is the Harbor verifier's score for the exported training answers; it is not a held-out test score and can differ from a checkpoint selection mean. Each final skill reproduces the `SKILL.md` injected into all 15 test runs. Where an archive is available, its exported `SKILL.md` was also compared directly with that text; matching checkpoint paths and the original selected source are recorded in the phase README. The local portfolio-management OpenSkill copy removes excess trailing blank lines from seven files; the archive and test configurations retain the exact originals.
 
 | Scenario | OpenSkill | SkillAdam | TRACE | SkillOpt |
 | --- | --- | --- | --- | --- |

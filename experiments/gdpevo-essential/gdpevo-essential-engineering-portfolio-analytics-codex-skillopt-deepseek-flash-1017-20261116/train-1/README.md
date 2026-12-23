@@ -5,7 +5,7 @@
 - Selected source recorded in all 15 test configurations: `skillopt-engineering-portfolio-analytics-resume-train/2026-11-16__18-26-39/train_tasks__r3Dg2oK/artifacts/submission/skill`.
 - The 15 test configurations contain identical injected `SKILL.md` text.
 - [Example test configuration](https://github.com/Peiyuan-Wang/gdpevo-codex-toolkit-traces/blob/7c4486e3ea483c4b5d60d32725120eb2eb486804/experiments/gdpevo-essential/gdpevo-essential-engineering-portfolio-analytics-codex-skillopt-deepseek-flash-1017-20261116/traces/test/attempt-1/engineering-portfolio-analytics-test-001/result.json).
-- The frozen `final-skill/SKILL.md` is the exact text embedded in those configurations.
+- The frozen `final-skill/SKILL.md` reproduces the text embedded in those configurations.
 - Source archive: [skillopt-engineering-portfolio-analytics-resume-train.tar.gz](https://github.com/Peiyuan-Wang/gdpevo-codex-toolkit-traces/blob/7c4486e3ea483c4b5d60d32725120eb2eb486804/reproducibility/training-archives/skillopt-engineering-portfolio-analytics-resume-train.tar.gz).
 - Skill in archive: `skillopt-engineering-portfolio-analytics-resume-train/2026-11-16__18-26-39/train_tasks__r3Dg2oK/artifacts/submission/skill/`.
 - Harbor trial result in archive: `skillopt-engineering-portfolio-analytics-resume-train/2026-11-16__18-26-39/train_tasks__r3Dg2oK/result.json`.

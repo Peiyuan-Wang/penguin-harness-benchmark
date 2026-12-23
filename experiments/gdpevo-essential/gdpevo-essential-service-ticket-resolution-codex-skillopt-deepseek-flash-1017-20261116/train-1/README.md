@@ -5,7 +5,7 @@
 - Selected source recorded in all 15 test configurations: `skillopt-service-ticket-resolution-train/2026-11-15__16-23-49/train_tasks__wpm62TP/artifacts/submission/skill`.
 - The 15 test configurations contain identical injected `SKILL.md` text.
 - [Example test configuration](https://github.com/Peiyuan-Wang/gdpevo-codex-toolkit-traces/blob/7c4486e3ea483c4b5d60d32725120eb2eb486804/experiments/gdpevo-essential/gdpevo-essential-service-ticket-resolution-codex-skillopt-deepseek-flash-1017-20261116/traces/test/attempt-1/service-ticket-resolution-test-001/result.json).
-- The frozen `final-skill/SKILL.md` is the exact text embedded in those configurations.
+- The frozen `final-skill/SKILL.md` reproduces the text embedded in those configurations.
 - Source archive: [skillopt-service-ticket-resolution-train.tar.gz](https://github.com/Peiyuan-Wang/gdpevo-codex-toolkit-traces/blob/7c4486e3ea483c4b5d60d32725120eb2eb486804/reproducibility/training-archives/skillopt-service-ticket-resolution-train.tar.gz).
 - Skill in archive: `skillopt-service-ticket-resolution-train/2026-11-15__16-23-49/train_tasks__wpm62TP/artifacts/submission/skill/`.
 - Harbor trial result in archive: `skillopt-service-ticket-resolution-train/2026-11-15__16-23-49/train_tasks__wpm62TP/result.json`.

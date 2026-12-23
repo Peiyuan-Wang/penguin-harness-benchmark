@@ -5,7 +5,7 @@
 - Selected source recorded in all 15 test configurations: `openskill-coverage-review-train/2026-11-15__21-05-19/train_tasks__F28sjVN/artifacts/submission/skill`.
 - The 15 test configurations contain identical injected `SKILL.md` text.
 - [Example test configuration](https://github.com/Peiyuan-Wang/gdpevo-codex-toolkit-traces/blob/7c4486e3ea483c4b5d60d32725120eb2eb486804/experiments/gdpevo-essential/gdpevo-essential-coverage-review-codex-openskill-deepseek-flash-1017-20261116/traces/test/attempt-1/coverage-review-test-001/result.json).
-- The frozen `final-skill/SKILL.md` is the exact text embedded in those configurations.
+- The frozen `final-skill/SKILL.md` reproduces the text embedded in those configurations.
 - Source archive: [openskill-coverage-review-train.tar.gz](https://github.com/Peiyuan-Wang/gdpevo-codex-toolkit-traces/blob/7c4486e3ea483c4b5d60d32725120eb2eb486804/reproducibility/training-archives/openskill-coverage-review-train.tar.gz).
 - Skill in archive: `openskill-coverage-review-train/2026-11-15__21-05-19/train_tasks__F28sjVN/artifacts/submission/skill/`.
 - Harbor trial result in archive: `openskill-coverage-review-train/2026-11-15__21-05-19/train_tasks__F28sjVN/result.json`.

@@ -305,4 +305,3 @@ When a template requests sales positioning:
   reduction of the pre-trade HY amount.
 - Hiding package ambiguity. If multiple packages satisfy all hard rules, state the
   ranking rule and why the chosen package wins under it.
-

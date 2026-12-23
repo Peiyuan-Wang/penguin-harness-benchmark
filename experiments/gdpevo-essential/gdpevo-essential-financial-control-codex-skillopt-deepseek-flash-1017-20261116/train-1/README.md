@@ -5,7 +5,7 @@
 - Selected source recorded in all 15 test configurations: `skillopt-financial-control-resume-train/2026-11-16__03-15-33/train_tasks__sm3FKqH/artifacts/submission/skill`.
 - The 15 test configurations contain identical injected `SKILL.md` text.
 - [Example test configuration](https://github.com/Peiyuan-Wang/gdpevo-codex-toolkit-traces/blob/7c4486e3ea483c4b5d60d32725120eb2eb486804/experiments/gdpevo-essential/gdpevo-essential-financial-control-codex-skillopt-deepseek-flash-1017-20261116/traces/test/attempt-1/financial-control-test-001/result.json).
-- The frozen `final-skill/SKILL.md` is the exact text embedded in those configurations.
+- The frozen `final-skill/SKILL.md` reproduces the text embedded in those configurations.
 - Source archive: [skillopt-financial-control-resume-train.tar.gz](https://github.com/Peiyuan-Wang/gdpevo-codex-toolkit-traces/blob/7c4486e3ea483c4b5d60d32725120eb2eb486804/reproducibility/training-archives/skillopt-financial-control-resume-train.tar.gz).
 - Skill in archive: `skillopt-financial-control-resume-train/2026-11-16__03-15-33/train_tasks__sm3FKqH/artifacts/submission/skill/`.
 - Harbor trial result in archive: `skillopt-financial-control-resume-train/2026-11-16__03-15-33/train_tasks__sm3FKqH/result.json`.

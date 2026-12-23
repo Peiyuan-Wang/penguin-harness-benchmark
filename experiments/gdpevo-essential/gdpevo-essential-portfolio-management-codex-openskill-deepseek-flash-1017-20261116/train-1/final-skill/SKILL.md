@@ -95,4 +95,3 @@ Before writing an answer, verify all of the following:
    suffix, comma, or prose wrapper.
 5. Derived rows can be traced to one frozen snapshot whose selected as-of dates
    agree, and every non-unique selection has a stated decision rule.
-

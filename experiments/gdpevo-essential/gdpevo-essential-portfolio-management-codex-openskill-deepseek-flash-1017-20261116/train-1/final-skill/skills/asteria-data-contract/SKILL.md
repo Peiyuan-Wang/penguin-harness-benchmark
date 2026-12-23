@@ -150,4 +150,3 @@ actual comparison establishes no conflict; never use
 - Hard-coding policy values, quarter dates, watchlists, or instrument analytics in
   the answer or in a reusable script.
 - Adding explanatory keys to an answer whose template requires an exact object.
-

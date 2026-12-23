@@ -5,7 +5,7 @@
 - Selected source recorded in all 15 test configurations: `skilladam-engineering-portfolio-analytics-train/2026-11-15__21-17-35/train_tasks__zqFbkZN/artifacts/submission/skill`.
 - The 15 test configurations contain identical injected `SKILL.md` text.
 - [Example test configuration](https://github.com/Peiyuan-Wang/gdpevo-codex-toolkit-traces/blob/7c4486e3ea483c4b5d60d32725120eb2eb486804/experiments/gdpevo-essential/gdpevo-essential-engineering-portfolio-analytics-codex-skilladam-deepseek-flash-1017-20261116/traces/test/attempt-1/engineering-portfolio-analytics-test-001/result.json).
-- The frozen `final-skill/SKILL.md` is the exact text embedded in those configurations.
+- The frozen `final-skill/SKILL.md` reproduces the text embedded in those configurations.
 - Source archive: [skilladam-engineering-portfolio-analytics-train.tar.gz](https://github.com/Peiyuan-Wang/gdpevo-codex-toolkit-traces/blob/7c4486e3ea483c4b5d60d32725120eb2eb486804/reproducibility/training-archives/skilladam-engineering-portfolio-analytics-train.tar.gz).
 - Skill in archive: `skilladam-engineering-portfolio-analytics-train/2026-11-15__21-17-35/train_tasks__zqFbkZN/artifacts/submission/skill/`.
 - Harbor trial result in archive: `skilladam-engineering-portfolio-analytics-train/2026-11-15__21-17-35/train_tasks__zqFbkZN/result.json`.

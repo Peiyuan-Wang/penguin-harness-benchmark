@@ -5,7 +5,7 @@
 - Selected source recorded in all 15 test configurations: `openskill-court-clerk-operations-train/2026-11-15__21-12-47/train_tasks__vF2NHHv/artifacts/submission/skill`.
 - The 15 test configurations contain identical injected `SKILL.md` text.
 - [Example test configuration](https://github.com/Peiyuan-Wang/gdpevo-codex-toolkit-traces/blob/7c4486e3ea483c4b5d60d32725120eb2eb486804/experiments/gdpevo-essential/gdpevo-essential-court-clerk-operations-codex-openskill-deepseek-flash-1017-20261116/traces/test/attempt-1/court-clerk-operations-test-001/result.json).
-- The frozen `final-skill/SKILL.md` is the exact text embedded in those configurations.
+- The frozen `final-skill/SKILL.md` reproduces the text embedded in those configurations.
 - Source archive: [openskill-court-clerk-operations-train.tar.gz](https://github.com/Peiyuan-Wang/gdpevo-codex-toolkit-traces/blob/7c4486e3ea483c4b5d60d32725120eb2eb486804/reproducibility/training-archives/openskill-court-clerk-operations-train.tar.gz).
 - Skill in archive: `openskill-court-clerk-operations-train/2026-11-15__21-12-47/train_tasks__vF2NHHv/artifacts/submission/skill/`.
 - Harbor trial result in archive: `openskill-court-clerk-operations-train/2026-11-15__21-12-47/train_tasks__vF2NHHv/result.json`.

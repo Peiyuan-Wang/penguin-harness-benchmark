@@ -100,4 +100,3 @@ cutoff or a prior view.
 their core functions (`evaluate_trades`, `build_equal_ticket_packages`,
 `correlation_review`, and `derive_rows`) for a task-specific assembler that stays
 outside the reusable library.
-
